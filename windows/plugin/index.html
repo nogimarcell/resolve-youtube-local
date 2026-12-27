@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'"><title>YouTube Local</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="identity"><svg width="25" height="25" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="4" fill="currentColor"/><path d="m10 8 6 4-6 4Z" fill="#202020"/></svg><h1>YouTube Local</h1></div><span class="integration">Resolve Studio</span></header>
+<main>
+<form id="form">
+<section class="source"><div class="section-title"><span class="index">01</span><h2>Forrás</h2></div><label for="url">Nyilvános videó linkje</label><input id="url" type="url" required placeholder="Videólink beillesztése…" autocomplete="off" spellcheck="false"><p class="hint">YouTube · Facebook · Instagram · TikTok · X · Vimeo</p></section>
+<section><div class="section-title"><span class="index">02</span><h2>Letöltés beállításai</h2></div>
+<div class="setting"><div><label for="quality">Minőség</label><p class="hint" id="format-hint">MP4 · H.264 / AAC</p></div><select id="quality"><option value="720">Legfeljebb 720p</option><option value="1080" selected>Legfeljebb 1080p</option><option value="2160">Legfeljebb 4K</option><option value="audio">Csak hang · WAV</option></select></div>
+<div class="setting destination"><div class="folder-copy"><label>Mentés helye</label><p id="destination">Válassz egy helyi mappát</p></div><button type="button" id="folder">Tallózás…</button></div>
+<div class="download-actions"><span class="note">Az eredeti felbontásig.</span><div class="actions"><button id="cancel" type="button" disabled>Megszakítás</button><button class="primary" id="start" type="submit">Letöltés <span aria-hidden="true">↓</span></button></div></div>
+</section></form>
+<section class="output"><div class="section-title"><span class="index">03</span><h2>Médiatár</h2></div>
+<div class="status-line"><span class="status-dot" aria-hidden="true"></span><p id="status" role="status" aria-live="polite">Eszközök ellenőrzése…</p></div>
+<div id="result" hidden><span class="file-type">MEDIA</span><div class="file-copy"><p id="filename"></p><p id="filepath"></p></div></div>
+<div class="output-actions"><p class="hint">Importálás a megnyitott projekt<br>kijelölt médiamappájába.</p><div class="actions"><button id="reveal" disabled>Megnyitás mappában</button><button id="import" disabled>Importálás <span aria-hidden="true">↗</span></button></div></div>
+</section>
+<details id="details"><summary>Folyamatnapló</summary><pre id="log" aria-label="Letöltési napló">Még nincs folyamat.</pre></details>
+</main><footer><span>Helyi letöltés és importálás</span><span>v0.3.0</span></footer><script src="renderer.js"></script></body></html>
