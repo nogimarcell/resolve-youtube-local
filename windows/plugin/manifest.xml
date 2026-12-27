@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BlackmagicDesign><Plugin><Id>com.local.resolve.youtube</Id><Name>YouTube Local</Name><Version>0.3.0</Version><Description>Helyi letöltés és importálás</Description><FilePath>main.js</FilePath></Plugin></BlackmagicDesign>
