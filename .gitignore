@@ -1,0 +1,15 @@
+# Generated / local runtime files
+tools.json
+last-output.json
+WorkflowIntegration.node
+installed-versions.txt
+venv/
+bin/
+node_modules/
+__pycache__/
+*.py[cod]
+
+# OS / archives
+.DS_Store
+*.zip
+*.log
