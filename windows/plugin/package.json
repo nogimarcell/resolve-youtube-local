@@ -1,0 +1,7 @@
+{
+  "name": "resolve-youtube-local",
+  "version": "0.3.0",
+  "private": true,
+  "main": "main.js",
+  "description": "Local video downloader for DaVinci Resolve Studio"
+}
